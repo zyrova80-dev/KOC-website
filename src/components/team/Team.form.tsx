@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { TeamMember } from "../../services/teamService";
-import { Input, TextArea } from "../ui";
+import { Button, Input, TextArea } from "../ui";
 
 type TeamFormProps = {
   onAdd: (
@@ -134,9 +134,9 @@ function TeamForm({ onAdd }: TeamFormProps) {
         onChange={handleChange}
       />
 
-      <button type="submit">
+      <Button type="submit">
         Add Team Member
-      </button>
+      </Button>
 
     </form>
 
